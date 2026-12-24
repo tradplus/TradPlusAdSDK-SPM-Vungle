@@ -16,11 +16,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.1")
+            .upToNextMinor(from: "15.21.0")
         ),
         .package(
             url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git",
-            .exact("7.8.0")
+            .exact("7.8.1")
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPVungleAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Vungle/releases/download/15.20.1/TPVungleAdapter-15.20.1.xcframework.zip",
-            checksum: "b0f3bee3c1f73e041092608ff8032f58b939c2c621af2b18267c3777994dcfb0"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Vungle/releases/download/15.21.0/TPVungleAdapter-15.21.0.xcframework.zip",
+            checksum: "1b0ad5a0575b3e3b28fad1e5160cbf7757fc12263dbcaf2f35bf0020df173a27"
         ),
     ]
 )
